@@ -1,0 +1,13 @@
+{
+  "title": "DAG Builder: a browser-based causal diagram editor for epidemiology",
+  "upload_type": "software",
+  "description": "Browser-based editor for causal directed acyclic graphs (DAGs). Classifies variables from the arrows relative to the declared exposure and outcome, draws conditioning boxes, finds minimal sufficient adjustment sets, explains open non-causal paths, supports measurement nodes and time-ordered layouts, and exports dagitty/ggdag R code.",
+  "creators": [
+    {
+      "name": "Subedi, Raj Kumar",
+      "affiliation": "Georgia State University",
+      "orcid": "0000-0002-9173-4063"
+    }
+  ],
+  "keywords": ["directed acyclic graphs", "causal inference", "epidemiology", "confounding", "dagitty", "teaching"]
+}

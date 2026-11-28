@@ -5,7 +5,7 @@ No installation required for end users — just open in a browser:
 **https://rajsubediresearch.github.io/dag-builder/**
 
 ---
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20058009.svg)](https://doi.org/10.5281/zenodo.20058009)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20058008.svg)](https://doi.org/10.5281/zenodo.20058008)
 
 ## Quickstart (run locally)
 
@@ -113,7 +113,8 @@ dag-builder/
 ## Citation
 
 If used in a manuscript:
-- Raj Subedi. (2026). rajsubediresearch/dag-builder: DAG Builder v1.0.0 (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.20058009
+- Subedi RK. (2026). DAG Builder (v2.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24614786
+  (all versions: https://doi.org/10.5281/zenodo.20058008)
 - Tennant PWG et al. (2021). Use of directed acyclic graphs (DAGs) to identify
   confounders in applied health research: review and recommendations.
   Int J Epidemiol. 50(2):620–632.
